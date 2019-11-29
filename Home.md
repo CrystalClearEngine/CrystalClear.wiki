@@ -1,6 +1,10 @@
+# Crystal Clear
+
 Welcome to the CrystalClear wiki!
 
-# Index:
+***
+
+# Index
 
 ## Examples:
 
