@@ -6,8 +6,8 @@ Welcome to the CrystalClear wiki!
 
 ### Code examples:
 
-* Hello World in HierarchyScript
+[* Hello World in HierarchyScript](https://github.com/CrystalClearEngine/CrystalClear/wiki/Scripting-Sample)
 
-* Static Methods & Events
+[* Static Methods & Events](https://github.com/CrystalClearEngine/CrystalClear/wiki/StaticMethod-Sample)
 
 ***
