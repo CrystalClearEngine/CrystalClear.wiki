@@ -3,6 +3,10 @@
 [File](https://github.com/CrystalClearEngine/CrystalClear/blob/master/Scripting%20Projects/HierarchySystem/HierarchyObject.cs)
  [Namespace](https://github.com/CrystalClearEngine/CrystalClear/wiki/HierarchySystem)
 
+
+***
+
+
 HierarchyObject is the base type for HierarchyObjects. [Custom HierarchyObjects](https://github.com/CrystalClearEngine/CrystalClear/wiki/Tutorial/Custom-HierarchyObjects) have to derive from this class, and HierarchyScripts' type parameter has to be a derivative (or HierarchyObject itself) of HierarchyObject. HierarchyObject is abstract, meaning it cannot be instanciated (you cannot do `new HierarchyObject()`).
 
 Analogues in other engines:
