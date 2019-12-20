@@ -7,7 +7,7 @@
 ***
 
 
-**HierarchyObject** is the base type for HierarchyObjects. [Custom HierarchyObjects](https://github.com/CrystalClearEngine/CrystalClear/wiki/Tutorial/Custom-HierarchyObjects) have to derive from this class, and [HierarchyScripts](https://github.com/CrystalClearEngine/CrystalClear/wiki/HierarchySystem.Scripting.HierarchyScript)' type parameter has to be a derivative (or HierarchyObject itself) of **HierarchyObject**. **HierarchyObject** is abstract, meaning it cannot be instantiated (you cannot do `new HierarchyObject()`). You can however instantiate most deriving types of **HierachyObject**.
+**HierarchyObject** is the base type for HierarchyObjects. [Custom HierarchyObjects](https://github.com/CrystalClearEngine/CrystalClear/wiki/Tutorial/Custom-HierarchyObjects) have to derive from this class, and [HierarchyScripts](https://github.com/CrystalClearEngine/CrystalClear/wiki/HierarchySystem.Scripting.HierarchyScript)' type parameter has to be a derivative (or HierarchyObject itself) of **HierarchyObject**. **HierarchyObject** is abstract, meaning it cannot be instantiated (you cannot do `new HierarchyObject()`). You can however instantiate most custom **HierachyObjects**.
 
 ***
 
