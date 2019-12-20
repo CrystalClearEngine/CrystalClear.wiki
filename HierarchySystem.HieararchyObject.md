@@ -1,7 +1,7 @@
 # HierarchyObject - Scripting API Documentation
 
-[File](https://github.com/CrystalClearEngine/CrystalClear/blob/master/Scripting%20Projects/HierarchySystem/HierarchyObject.cs)
- [Namespace](https://github.com/CrystalClearEngine/CrystalClear/wiki/HierarchySystem)
+[[File]](https://github.com/CrystalClearEngine/CrystalClear/blob/master/Scripting%20Projects/HierarchySystem/HierarchyObject.cs)
+ [[Namespace]](https://github.com/CrystalClearEngine/CrystalClear/wiki/HierarchySystem)
 
 
 ***
