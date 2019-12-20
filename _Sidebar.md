@@ -1,0 +1,1 @@
+[Scripting API Documentation](https://github.com/CrystalClearEngine/CrystalClear/wiki/Scripting-API-Documentation)
